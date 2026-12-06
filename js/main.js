@@ -24,7 +24,7 @@ var PROJECTS = [
   ],
   outcome: "A simple and user-friendly application to manage study notes.",
   live: "https://thejsvitheju2007-prog.github.io/student/student-notes-manager/",
-  code: "https://github.com/thejsvitheju2007-prog/student/tree/main/student-notes-manager"
+  code: "https://github.com/thejsvitheju2007-prog/student"
 },
 
 
