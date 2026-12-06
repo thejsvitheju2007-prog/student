@@ -8,6 +8,7 @@ var CONFIG = {
 };
 var PROJECTS = [
 
+
 {
   id: "notes",
   cat: "Web App",
@@ -22,9 +23,10 @@ var PROJECTS = [
     "Delete unwanted notes"
   ],
   outcome: "A simple and user-friendly application to manage study notes.",
-  live: "student-notes-manager/index.html",
-  code: "https://github.com/thejsvitheju2007-prog/portfolio/tree/main/student-notes-manager"
+  live: "https://thejsvitheju2007-prog.github.io/student/student-notes-manager/",
+  code: "https://github.com/thejsvitheju2007-prog/student/tree/main/student-notes-manager"
 },
+
 
   {
     id: "attendance", cat: "Web App", title: "Attendance Calculator", short: "Calculates attendance percentage and how many classes you can skip or must attend.",
