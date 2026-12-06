@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact | Thejasvi H M</title>
+    <meta name="description" content="Contact Thejasvi H M">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <nav aria-label="Main"><a class="logo" href="index.html">Thejasvi H M</a>
+                <div class="navr"><button class="theme" aria-label="Toggle dark mode"></button><button class="menu"
+                        aria-label="Menu">Menu</button></div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" class=on aria-current=page>Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="wrap">
+        <div class="page-h">
+            <h1>Contact</h1>
+            <p>Hiring or have a question? Send a message and I will reply by email.</p>
+        </div>
+        <section class="two">
+            <form id="cf" class="card"><label for="name">Your name</label><input id="name" name="name" required>
+                <label for="email">Your email</label><input id="email" name="email" type="email" required>
+                <label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea>
+                <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+                <button class="btn" type="submit">Send message</button>
+                <div id="msg" role="status"></div>
+            </form>
+           <div class="card">
+    <h3>Other ways to reach me</h3>
+
+    <p>Email:
+        <a href="https://mail.google.com/mail/?view=cm&to=thejsvitheju2007@gmail.com"
+           target="_blank">
+            thejsvitheju2007@gmail.com
+        </a>
+    </p>
+
+    <p>GitHub:
+  <a href="https://github.com/thejsvitheju2007-prog/" target="_blank">
+    GitHub Profile
+</a>
+    </p>
+</div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap"><span>&copy; <span id="year"></span> Thejasvi H M | Web Technology Lab</span><span><a
+                    href="https://github.com/thejsvitheju2007-prog" target="_blank" rel="noopener">GitHub</a> &middot;
+                <a href="https://mail.google.com/mail/?view=cm&to=thejsvitheju2007@gmail.com"
+   target="_blank">Email</a></span></div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="js/main.js"></script>
+</body>
+
+</html>

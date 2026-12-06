@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projects | Thejasvi H M</title>
+    <meta name="description" content="Projects by Thejasvi H M">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <nav aria-label="Main"><a class="logo" href="index.html">Thejasvi H M</a>
+                <div class="navr"><button class="theme" aria-label="Toggle dark mode"></button><button class="menu"
+                        aria-label="Menu">Menu</button></div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="projects.html" class=on aria-current=page>Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="wrap">
+        <div class="page-h">
+            <h1>Projects</h1>
+            <p>Select a project to see the problem, what I built and the result.</p>
+        </div>
+        <section>
+            <div id="filters" class="filters" role="group" aria-label="Filter projects"></div>
+            <div id="projects" class="grid"></div>
+        </section>
+        <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+            <div class="card"><button class="x" aria-label="Close">&times;</button>
+                <div id="mbody"></div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="wrap"><span>&copy; <span id="year"></span> Thejasvi H M | Web Technology Lab</span></div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

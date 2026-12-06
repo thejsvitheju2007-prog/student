@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Notes Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Notes Manager</h1>
+        <p>Organize your study notes easily</p>
+
+        <div class="form">
+            <input type="text" id="subject" placeholder="Enter Subject">
+            <input type="text" id="title" placeholder="Enter Note Title">
+            <textarea id="content" placeholder="Write your notes here"></textarea>
+            <button onclick="addNote()">Add Note</button>
+        </div>
+
+        <input type="text" id="search" placeholder="Search Notes..." oninput="displayNotes()">
+
+        <h2>My Notes</h2>
+        <div id="notesList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Attendance Calculator</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font: 17px/1.6 system-ui, sans-serif;
+            background: linear-gradient(135deg, #115e59, #0f766e 55%, #f59e0b);
+            display: grid;
+            place-items: center;
+            padding: 20px;
+            color: #0f2a27
+        }
+
+        .box {
+            background: #fff;
+            border-radius: 20px;
+            padding: 28px;
+            width: 100%;
+            max-width: 460px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .25)
+        }
+
+        h1 {
+            margin: 0 0 4px;
+            font-size: 1.6rem;
+            color: #115e59
+        }
+
+        .sub {
+            color: #51706b;
+            margin: 0 0 18px
+        }
+
+        input,
+        button {
+            font: inherit;
+            padding: 11px 13px;
+            border-radius: 10px;
+            border: 1.5px solid #bfe0d8
+        }
+
+        input {
+            width: 100%;
+            margin: 4px 0 14px
+        }
+
+        label {
+            font-weight: 600;
+            font-size: .95rem
+        }
+
+        .b {
+            background: #0d9488;
+            color: #fff;
+            border: 0;
+            cursor: pointer;
+            font-weight: 600
+        }
+
+        .b:hover {
+            background: #0f766e
+        }
+
+        .row {
+            display: flex;
+            gap: 8px
+        }
+
+        .row input {
+            margin: 0
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 16px 0 0
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 4px;
+            border-bottom: 1px solid #e2f3ee
+        }
+
+        li span {
+            flex: 1
+        }
+
+        li.done span {
+            text-decoration: line-through;
+            color: #8fb0a9
+        }
+
+        .x {
+            background: none;
+            border: 0;
+            color: #dc2626;
+            cursor: pointer;
+            font-size: 1.3rem;
+            padding: 0 6px
+        }
+
+        .f {
+            display: flex;
+            gap: 6px;
+            margin-top: 14px
+        }
+
+        .f button {
+            background: #e2f6f1;
+            border: 0;
+            cursor: pointer;
+            font-weight: 600;
+            color: #115e59;
+            padding: 6px 14px;
+            border-radius: 99px
+        }
+
+        .f .on {
+            background: #115e59;
+            color: #fff
+        }
+
+        .res {
+            margin-top: 6px;
+            padding: 16px;
+            border-radius: 14px;
+            background: #e2f6f1;
+            font-weight: 600
+        }
+
+        .big {
+            font-size: 2.4rem;
+            color: #115e59;
+            line-height: 1.1
+        }
+
+        .ok {
+            color: #0a8a63
+        }
+
+        .bad {
+            color: #d9382f
+        }
+
+        a {
+            color: #115e59;
+            font-size: .95rem
+        }
+    </style>
+</head>
+
+<body>
+    <main class="box">
+        <h1>Attendance Calculator</h1>
+        <p class="sub">Find your attendance percentage and how many classes you can miss, or must attend, to reach your
+            target.</p><label for="a">Classes attended</label><input id="a" type="number" min="0" value="30"><label
+            for="n">Total classes held</label><input id="n" type="number" min="1" value="40"><label for="g">Target
+            attendance (%)</label><input id="g" type="number" min="1" max="99" value="75"><button class="b" id="go"
+            style="width:100%">Calculate</button>
+        <div class="res" id="r" role="status" aria-live="polite" style="display:none"></div>
+        <p style="margin:18px 0 0"><a href="../projects.html">&larr; Back to portfolio</a></p>
+    </main>
+    <script>document.getElementById("go").onclick = function () {
+            var a = +document.getElementById("a").value, n = +document.getElementById("n").value, g = +document.getElementById("g").value, r = document.getElementById("r"); r.style.display = "block";
+            if (!(n > 0) || a < 0 || a > n || !(g > 0 && g < 100)) { r.innerHTML = '<span class="bad">Check your numbers: attended cannot be more than total, and target must be between 1 and 99.</span>'; return }
+            var p = a / n * 100, m; r.innerHTML = '<div class="big">' + p.toFixed(1) + '%</div>';
+            if (p >= g) { m = Math.floor(a * 100 / g - n); r.innerHTML += '<span class="ok">You are above ' + g + '%. You can miss ' + m + ' more class' + (m === 1 ? "" : "es") + ' and stay at or above the target.</span>' }
+            else { m = Math.ceil((g * n - 100 * a) / (100 - g)); r.innerHTML += '<span class="bad">You are below ' + g + '%. Attend the next ' + m + ' class' + (m === 1 ? "" : "es") + ' in a row to reach the target.</span>' }
+        };</script>
+</body>
+
+</html>
