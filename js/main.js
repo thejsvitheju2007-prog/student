@@ -9,6 +9,7 @@ var CONFIG = {
 var PROJECTS = [
 
 
+
 {
   id: "notes",
   cat: "Web App",
@@ -23,9 +24,10 @@ var PROJECTS = [
     "Delete unwanted notes"
   ],
   outcome: "A simple and user-friendly application to manage study notes.",
-  live: "https://thejsvitheju2007-prog.github.io/student/student-notes-manager/",
+  live: "https://thejsvitheju2007-prog.github.io/student/",
   code: "https://github.com/thejsvitheju2007-prog/student"
 },
+
 
 
   {
