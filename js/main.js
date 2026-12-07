@@ -24,7 +24,7 @@ var PROJECTS = [
     "Delete unwanted notes"
   ],
   outcome: "A simple and user-friendly application to manage study notes.",
-  live: "https://thejsvitheju2007-prog.github.io/student/",
+  live: "student-notes-manager/index.html",
   code: "https://github.com/thejsvitheju2007-prog/student"
 },
 
